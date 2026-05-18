@@ -1,0 +1,3813 @@
+{
+  "generated_at": "2026-05-18T06:05:06.431417",
+  "nodes": [
+    {
+      "id": "default:memory:1",
+      "kind": "memory",
+      "label": "记忆 #7",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "kind": "control_axiom",
+        "source": "import",
+        "pinned": true,
+        "archived": false,
+        "recall_count": 0,
+        "source_type": "memory",
+        "review_score": 0.85,
+        "source_record_id": "memory:7",
+        "summary": "先稳定再智能：已知 bug、时间漂移、检索错路径未修前不引入新能力——这是控制论里 \"先校正偏差再扩展目标\" 的直译。",
+        "created_at": "2026-05-18T06:05:06.345703"
+      }
+    },
+    {
+      "id": "default:entity:control-axiom",
+      "kind": "entity",
+      "label": "control_axiom",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "control axiom",
+        "aliases": [
+          "control_axiom"
+        ],
+        "source_record_ids": [
+          "memory:7",
+          "memory:6",
+          "memory:5",
+          "memory:4",
+          "memory:3",
+          "memory:2",
+          "memory:1"
+        ],
+        "evidence": [
+          "先稳定再智能：已知 bug、时间漂移、检索错路径未修前不引入新能力——这是控制论里 \"先校正偏差再扩展目标\" 的直译。"
+        ],
+        "source_type": "memory",
+        "entity_type": "concept"
+      }
+    },
+    {
+      "id": "default:entity:import",
+      "kind": "entity",
+      "label": "import",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "import",
+        "aliases": [
+          "import"
+        ],
+        "source_record_ids": [
+          "memory:7",
+          "memory:6",
+          "memory:5",
+          "memory:4",
+          "memory:3",
+          "memory:2",
+          "memory:1"
+        ],
+        "evidence": [
+          "先稳定再智能：已知 bug、时间漂移、检索错路径未修前不引入新能力——这是控制论里 \"先校正偏差再扩展目标\" 的直译。"
+        ],
+        "source_type": "memory",
+        "entity_type": "concept"
+      }
+    },
+    {
+      "id": "default:entity:default",
+      "kind": "entity",
+      "label": "default",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "default",
+        "aliases": [
+          "default"
+        ],
+        "source_record_ids": [
+          "memory:7",
+          "memory:6",
+          "memory:5",
+          "memory:4",
+          "memory:3",
+          "memory:2",
+          "memory:1"
+        ],
+        "evidence": [
+          "先稳定再智能：已知 bug、时间漂移、检索错路径未修前不引入新能力——这是控制论里 \"先校正偏差再扩展目标\" 的直译。"
+        ],
+        "source_type": "memory",
+        "entity_type": "concept"
+      }
+    },
+    {
+      "id": "default:entity:记忆",
+      "kind": "entity",
+      "label": "记忆",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "记忆",
+        "aliases": [
+          "记忆"
+        ],
+        "source_record_ids": [
+          "memory:7",
+          "memory:6",
+          "memory:5",
+          "memory:4",
+          "memory:3",
+          "memory:2",
+          "memory:1"
+        ],
+        "evidence": [
+          "先稳定再智能：已知 bug、时间漂移、检索错路径未修前不引入新能力——这是控制论里 \"先校正偏差再扩展目标\" 的直译。",
+          "记忆只存核心逻辑：一次性细节、聊天日志、临时上下文不进记忆体；进得来的必须是可在未来同类场景下复用的逻辑。",
+          "系统可靠性 > 元件精度：单条记忆不必完美，但 cron 复盘 + 用户确认 + agent 执行 这条反馈回路必须通畅。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:先稳定再智能",
+      "kind": "entity",
+      "label": "先稳定再智能",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "先稳定再智能",
+        "aliases": [
+          "先稳定再智能"
+        ],
+        "source_record_ids": [
+          "memory:7"
+        ],
+        "evidence": [
+          "先稳定再智能：已知 bug、时间漂移、检索错路径未修前不引入新能力——这是控制论里 \"先校正偏差再扩展目标\" 的直译。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:已知",
+      "kind": "entity",
+      "label": "已知",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "已知",
+        "aliases": [
+          "已知"
+        ],
+        "source_record_ids": [
+          "memory:7"
+        ],
+        "evidence": [
+          "先稳定再智能：已知 bug、时间漂移、检索错路径未修前不引入新能力——这是控制论里 \"先校正偏差再扩展目标\" 的直译。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:bug",
+      "kind": "entity",
+      "label": "bug",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "bug",
+        "aliases": [
+          "bug"
+        ],
+        "source_record_ids": [
+          "memory:7"
+        ],
+        "evidence": [
+          "先稳定再智能：已知 bug、时间漂移、检索错路径未修前不引入新能力——这是控制论里 \"先校正偏差再扩展目标\" 的直译。"
+        ],
+        "source_type": "memory",
+        "entity_type": "concept"
+      }
+    },
+    {
+      "id": "default:entity:时间漂移",
+      "kind": "entity",
+      "label": "时间漂移",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "时间漂移",
+        "aliases": [
+          "时间漂移"
+        ],
+        "source_record_ids": [
+          "memory:7"
+        ],
+        "evidence": [
+          "先稳定再智能：已知 bug、时间漂移、检索错路径未修前不引入新能力——这是控制论里 \"先校正偏差再扩展目标\" 的直译。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:检索错路径未修前",
+      "kind": "entity",
+      "label": "检索错路径未修前",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "检索错路径未修前",
+        "aliases": [
+          "检索错路径未修前"
+        ],
+        "source_record_ids": [
+          "memory:7"
+        ],
+        "evidence": [
+          "先稳定再智能：已知 bug、时间漂移、检索错路径未修前不引入新能力——这是控制论里 \"先校正偏差再扩展目标\" 的直译。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:不引入新能力",
+      "kind": "entity",
+      "label": "不引入新能力",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "不引入新能力",
+        "aliases": [
+          "不引入新能力"
+        ],
+        "source_record_ids": [
+          "memory:7"
+        ],
+        "evidence": [
+          "先稳定再智能：已知 bug、时间漂移、检索错路径未修前不引入新能力——这是控制论里 \"先校正偏差再扩展目标\" 的直译。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:这是控制论里",
+      "kind": "entity",
+      "label": "这是控制论里",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "这是控制论里",
+        "aliases": [
+          "这是控制论里"
+        ],
+        "source_record_ids": [
+          "memory:7"
+        ],
+        "evidence": [
+          "先稳定再智能：已知 bug、时间漂移、检索错路径未修前不引入新能力——这是控制论里 \"先校正偏差再扩展目标\" 的直译。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:先校正偏差再扩展",
+      "kind": "entity",
+      "label": "先校正偏差再扩展",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "先校正偏差再扩展",
+        "aliases": [
+          "先校正偏差再扩展"
+        ],
+        "source_record_ids": [
+          "memory:7"
+        ],
+        "evidence": [
+          "先稳定再智能：已知 bug、时间漂移、检索错路径未修前不引入新能力——这是控制论里 \"先校正偏差再扩展目标\" 的直译。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:目标",
+      "kind": "entity",
+      "label": "目标",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "目标",
+        "aliases": [
+          "目标"
+        ],
+        "source_record_ids": [
+          "memory:7",
+          "memory:1"
+        ],
+        "evidence": [
+          "先稳定再智能：已知 bug、时间漂移、检索错路径未修前不引入新能力——这是控制论里 \"先校正偏差再扩展目标\" 的直译。",
+          "目标→状态→偏差→反馈→执行→校正：动手前先把这条闭环走一遍，明确目标、可观测状态、判定偏差的指标。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:的直译",
+      "kind": "entity",
+      "label": "的直译",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "的直译",
+        "aliases": [
+          "的直译"
+        ],
+        "source_record_ids": [
+          "memory:7"
+        ],
+        "evidence": [
+          "先稳定再智能：已知 bug、时间漂移、检索错路径未修前不引入新能力——这是控制论里 \"先校正偏差再扩展目标\" 的直译。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:memory:2",
+      "kind": "memory",
+      "label": "记忆 #6",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "kind": "control_axiom",
+        "source": "import",
+        "pinned": true,
+        "archived": false,
+        "recall_count": 0,
+        "source_type": "memory",
+        "review_score": 0.85,
+        "source_record_id": "memory:6",
+        "summary": "skill 延迟梳理：skill 在创建时不要强行用控制论梳理；等到一天工作完成或阶段结束，再把 memory + skill 一起按控制论闭环复盘。",
+        "created_at": "2026-05-18T06:05:06.343336"
+      }
+    },
+    {
+      "id": "default:entity:skill",
+      "kind": "entity",
+      "label": "skill",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "skill",
+        "aliases": [
+          "skill"
+        ],
+        "source_record_ids": [
+          "memory:6",
+          "memory:3"
+        ],
+        "evidence": [
+          "skill 延迟梳理：skill 在创建时不要强行用控制论梳理；等到一天工作完成或阶段结束，再把 memory + skill 一起按控制论闭环复盘。",
+          "三层递阶控制：L1 控制论原则（思考方式） → L2 抽象底层逻辑（触发条件 / 判断标准 / 失败信号） → L3 落地场景核心逻辑（触发对应工具或 skill）。"
+        ],
+        "source_type": "memory",
+        "entity_type": "concept"
+      }
+    },
+    {
+      "id": "default:entity:延迟梳理",
+      "kind": "entity",
+      "label": "延迟梳理",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "延迟梳理",
+        "aliases": [
+          "延迟梳理"
+        ],
+        "source_record_ids": [
+          "memory:6"
+        ],
+        "evidence": [
+          "skill 延迟梳理：skill 在创建时不要强行用控制论梳理；等到一天工作完成或阶段结束，再把 memory + skill 一起按控制论闭环复盘。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:在创建时不要强行",
+      "kind": "entity",
+      "label": "在创建时不要强行",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "在创建时不要强行",
+        "aliases": [
+          "在创建时不要强行"
+        ],
+        "source_record_ids": [
+          "memory:6"
+        ],
+        "evidence": [
+          "skill 延迟梳理：skill 在创建时不要强行用控制论梳理；等到一天工作完成或阶段结束，再把 memory + skill 一起按控制论闭环复盘。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:用控制论梳理",
+      "kind": "entity",
+      "label": "用控制论梳理",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "用控制论梳理",
+        "aliases": [
+          "用控制论梳理"
+        ],
+        "source_record_ids": [
+          "memory:6"
+        ],
+        "evidence": [
+          "skill 延迟梳理：skill 在创建时不要强行用控制论梳理；等到一天工作完成或阶段结束，再把 memory + skill 一起按控制论闭环复盘。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:等到一天工作完成",
+      "kind": "entity",
+      "label": "等到一天工作完成",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "等到一天工作完成",
+        "aliases": [
+          "等到一天工作完成"
+        ],
+        "source_record_ids": [
+          "memory:6"
+        ],
+        "evidence": [
+          "skill 延迟梳理：skill 在创建时不要强行用控制论梳理；等到一天工作完成或阶段结束，再把 memory + skill 一起按控制论闭环复盘。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:或阶段结束",
+      "kind": "entity",
+      "label": "或阶段结束",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "或阶段结束",
+        "aliases": [
+          "或阶段结束"
+        ],
+        "source_record_ids": [
+          "memory:6"
+        ],
+        "evidence": [
+          "skill 延迟梳理：skill 在创建时不要强行用控制论梳理；等到一天工作完成或阶段结束，再把 memory + skill 一起按控制论闭环复盘。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:再把",
+      "kind": "entity",
+      "label": "再把",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "再把",
+        "aliases": [
+          "再把"
+        ],
+        "source_record_ids": [
+          "memory:6"
+        ],
+        "evidence": [
+          "skill 延迟梳理：skill 在创建时不要强行用控制论梳理；等到一天工作完成或阶段结束，再把 memory + skill 一起按控制论闭环复盘。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:memory",
+      "kind": "entity",
+      "label": "memory",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "memory",
+        "aliases": [
+          "memory"
+        ],
+        "source_record_ids": [
+          "memory:6"
+        ],
+        "evidence": [
+          "skill 延迟梳理：skill 在创建时不要强行用控制论梳理；等到一天工作完成或阶段结束，再把 memory + skill 一起按控制论闭环复盘。"
+        ],
+        "source_type": "memory",
+        "entity_type": "document"
+      }
+    },
+    {
+      "id": "default:entity:一起按控制论闭环",
+      "kind": "entity",
+      "label": "一起按控制论闭环",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "一起按控制论闭环",
+        "aliases": [
+          "一起按控制论闭环"
+        ],
+        "source_record_ids": [
+          "memory:6"
+        ],
+        "evidence": [
+          "skill 延迟梳理：skill 在创建时不要强行用控制论梳理；等到一天工作完成或阶段结束，再把 memory + skill 一起按控制论闭环复盘。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:复盘",
+      "kind": "entity",
+      "label": "复盘",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "复盘",
+        "aliases": [
+          "复盘"
+        ],
+        "source_record_ids": [
+          "memory:6",
+          "memory:2"
+        ],
+        "evidence": [
+          "skill 延迟梳理：skill 在创建时不要强行用控制论梳理；等到一天工作完成或阶段结束，再把 memory + skill 一起按控制论闭环复盘。",
+          "系统可靠性 > 元件精度：单条记忆不必完美，但 cron 复盘 + 用户确认 + agent 执行 这条反馈回路必须通畅。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:memory:3",
+      "kind": "memory",
+      "label": "记忆 #5",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "kind": "control_axiom",
+        "source": "import",
+        "pinned": true,
+        "archived": false,
+        "recall_count": 0,
+        "source_type": "memory",
+        "review_score": 0.85,
+        "source_record_id": "memory:5",
+        "summary": "记忆只存核心逻辑：一次性细节、聊天日志、临时上下文不进记忆体；进得来的必须是可在未来同类场景下复用的逻辑。",
+        "created_at": "2026-05-18T06:05:06.341541"
+      }
+    },
+    {
+      "id": "default:entity:记忆只存核心逻辑",
+      "kind": "entity",
+      "label": "记忆只存核心逻辑",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "记忆只存核心逻辑",
+        "aliases": [
+          "记忆只存核心逻辑"
+        ],
+        "source_record_ids": [
+          "memory:5"
+        ],
+        "evidence": [
+          "记忆只存核心逻辑：一次性细节、聊天日志、临时上下文不进记忆体；进得来的必须是可在未来同类场景下复用的逻辑。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:一次性细节",
+      "kind": "entity",
+      "label": "一次性细节",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "一次性细节",
+        "aliases": [
+          "一次性细节"
+        ],
+        "source_record_ids": [
+          "memory:5"
+        ],
+        "evidence": [
+          "记忆只存核心逻辑：一次性细节、聊天日志、临时上下文不进记忆体；进得来的必须是可在未来同类场景下复用的逻辑。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:聊天日志",
+      "kind": "entity",
+      "label": "聊天日志",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "聊天日志",
+        "aliases": [
+          "聊天日志"
+        ],
+        "source_record_ids": [
+          "memory:5"
+        ],
+        "evidence": [
+          "记忆只存核心逻辑：一次性细节、聊天日志、临时上下文不进记忆体；进得来的必须是可在未来同类场景下复用的逻辑。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:临时上下文不进记",
+      "kind": "entity",
+      "label": "临时上下文不进记",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "临时上下文不进记",
+        "aliases": [
+          "临时上下文不进记"
+        ],
+        "source_record_ids": [
+          "memory:5"
+        ],
+        "evidence": [
+          "记忆只存核心逻辑：一次性细节、聊天日志、临时上下文不进记忆体；进得来的必须是可在未来同类场景下复用的逻辑。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:忆体",
+      "kind": "entity",
+      "label": "忆体",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "忆体",
+        "aliases": [
+          "忆体"
+        ],
+        "source_record_ids": [
+          "memory:5"
+        ],
+        "evidence": [
+          "记忆只存核心逻辑：一次性细节、聊天日志、临时上下文不进记忆体；进得来的必须是可在未来同类场景下复用的逻辑。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:进得来的必须是可",
+      "kind": "entity",
+      "label": "进得来的必须是可",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "进得来的必须是可",
+        "aliases": [
+          "进得来的必须是可"
+        ],
+        "source_record_ids": [
+          "memory:5"
+        ],
+        "evidence": [
+          "记忆只存核心逻辑：一次性细节、聊天日志、临时上下文不进记忆体；进得来的必须是可在未来同类场景下复用的逻辑。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:在未来同类场景下",
+      "kind": "entity",
+      "label": "在未来同类场景下",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "在未来同类场景下",
+        "aliases": [
+          "在未来同类场景下"
+        ],
+        "source_record_ids": [
+          "memory:5"
+        ],
+        "evidence": [
+          "记忆只存核心逻辑：一次性细节、聊天日志、临时上下文不进记忆体；进得来的必须是可在未来同类场景下复用的逻辑。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:复用的逻辑",
+      "kind": "entity",
+      "label": "复用的逻辑",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "复用的逻辑",
+        "aliases": [
+          "复用的逻辑"
+        ],
+        "source_record_ids": [
+          "memory:5"
+        ],
+        "evidence": [
+          "记忆只存核心逻辑：一次性细节、聊天日志、临时上下文不进记忆体；进得来的必须是可在未来同类场景下复用的逻辑。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:memory:4",
+      "kind": "memory",
+      "label": "记忆 #4",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "kind": "control_axiom",
+        "source": "import",
+        "pinned": true,
+        "archived": false,
+        "recall_count": 0,
+        "source_type": "memory",
+        "review_score": 0.85,
+        "source_record_id": "memory:4",
+        "summary": "综合集成（定性 + 定量）：用户经验是定性，工具调用统计是定量，agent 把两者合成模型，最后由用户确认收敛。",
+        "created_at": "2026-05-18T06:05:06.337698"
+      }
+    },
+    {
+      "id": "default:entity:综合集成",
+      "kind": "entity",
+      "label": "综合集成",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "综合集成",
+        "aliases": [
+          "综合集成"
+        ],
+        "source_record_ids": [
+          "memory:4"
+        ],
+        "evidence": [
+          "综合集成（定性 + 定量）：用户经验是定性，工具调用统计是定量，agent 把两者合成模型，最后由用户确认收敛。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:定性",
+      "kind": "entity",
+      "label": "定性",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "定性",
+        "aliases": [
+          "定性"
+        ],
+        "source_record_ids": [
+          "memory:4"
+        ],
+        "evidence": [
+          "综合集成（定性 + 定量）：用户经验是定性，工具调用统计是定量，agent 把两者合成模型，最后由用户确认收敛。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:定量",
+      "kind": "entity",
+      "label": "定量",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "定量",
+        "aliases": [
+          "定量"
+        ],
+        "source_record_ids": [
+          "memory:4"
+        ],
+        "evidence": [
+          "综合集成（定性 + 定量）：用户经验是定性，工具调用统计是定量，agent 把两者合成模型，最后由用户确认收敛。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:用户经验是定性",
+      "kind": "entity",
+      "label": "用户经验是定性",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "用户经验是定性",
+        "aliases": [
+          "用户经验是定性"
+        ],
+        "source_record_ids": [
+          "memory:4"
+        ],
+        "evidence": [
+          "综合集成（定性 + 定量）：用户经验是定性，工具调用统计是定量，agent 把两者合成模型，最后由用户确认收敛。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:工具调用统计是定",
+      "kind": "entity",
+      "label": "工具调用统计是定",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "工具调用统计是定",
+        "aliases": [
+          "工具调用统计是定"
+        ],
+        "source_record_ids": [
+          "memory:4"
+        ],
+        "evidence": [
+          "综合集成（定性 + 定量）：用户经验是定性，工具调用统计是定量，agent 把两者合成模型，最后由用户确认收敛。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:agent",
+      "kind": "entity",
+      "label": "agent",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "agent",
+        "aliases": [
+          "agent"
+        ],
+        "source_record_ids": [
+          "memory:4",
+          "memory:2",
+          "runtime:turn-context"
+        ],
+        "evidence": [
+          "综合集成（定性 + 定量）：用户经验是定性，工具调用统计是定量，agent 把两者合成模型，最后由用户确认收敛。",
+          "系统可靠性 > 元件精度：单条记忆不必完美，但 cron 复盘 + 用户确认 + agent 执行 这条反馈回路必须通畅。"
+        ],
+        "source_type": "memory",
+        "entity_type": "system"
+      }
+    },
+    {
+      "id": "default:entity:把两者合成模型",
+      "kind": "entity",
+      "label": "把两者合成模型",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "把两者合成模型",
+        "aliases": [
+          "把两者合成模型"
+        ],
+        "source_record_ids": [
+          "memory:4"
+        ],
+        "evidence": [
+          "综合集成（定性 + 定量）：用户经验是定性，工具调用统计是定量，agent 把两者合成模型，最后由用户确认收敛。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:最后由用户确认收",
+      "kind": "entity",
+      "label": "最后由用户确认收",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "最后由用户确认收",
+        "aliases": [
+          "最后由用户确认收"
+        ],
+        "source_record_ids": [
+          "memory:4"
+        ],
+        "evidence": [
+          "综合集成（定性 + 定量）：用户经验是定性，工具调用统计是定量，agent 把两者合成模型，最后由用户确认收敛。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:memory:5",
+      "kind": "memory",
+      "label": "记忆 #3",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "kind": "control_axiom",
+        "source": "import",
+        "pinned": true,
+        "archived": false,
+        "recall_count": 0,
+        "source_type": "memory",
+        "review_score": 0.85,
+        "source_record_id": "memory:3",
+        "summary": "三层递阶控制：L1 控制论原则（思考方式） → L2 抽象底层逻辑（触发条件 / 判断标准 / 失败信号） → L3 落地场景核心逻辑（触发对应工具或 skill）。",
+        "created_at": "2026-05-18T06:05:06.328434"
+      }
+    },
+    {
+      "id": "default:entity:三层递阶控制",
+      "kind": "entity",
+      "label": "三层递阶控制",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "三层递阶控制",
+        "aliases": [
+          "三层递阶控制"
+        ],
+        "source_record_ids": [
+          "memory:3"
+        ],
+        "evidence": [
+          "三层递阶控制：L1 控制论原则（思考方式） → L2 抽象底层逻辑（触发条件 / 判断标准 / 失败信号） → L3 落地场景核心逻辑（触发对应工具或 skill）。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:控制论原则",
+      "kind": "entity",
+      "label": "控制论原则",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "控制论原则",
+        "aliases": [
+          "控制论原则"
+        ],
+        "source_record_ids": [
+          "memory:3"
+        ],
+        "evidence": [
+          "三层递阶控制：L1 控制论原则（思考方式） → L2 抽象底层逻辑（触发条件 / 判断标准 / 失败信号） → L3 落地场景核心逻辑（触发对应工具或 skill）。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:思考方式",
+      "kind": "entity",
+      "label": "思考方式",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "思考方式",
+        "aliases": [
+          "思考方式"
+        ],
+        "source_record_ids": [
+          "memory:3"
+        ],
+        "evidence": [
+          "三层递阶控制：L1 控制论原则（思考方式） → L2 抽象底层逻辑（触发条件 / 判断标准 / 失败信号） → L3 落地场景核心逻辑（触发对应工具或 skill）。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:抽象底层逻辑",
+      "kind": "entity",
+      "label": "抽象底层逻辑",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "抽象底层逻辑",
+        "aliases": [
+          "抽象底层逻辑"
+        ],
+        "source_record_ids": [
+          "memory:3"
+        ],
+        "evidence": [
+          "三层递阶控制：L1 控制论原则（思考方式） → L2 抽象底层逻辑（触发条件 / 判断标准 / 失败信号） → L3 落地场景核心逻辑（触发对应工具或 skill）。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:触发条件",
+      "kind": "entity",
+      "label": "触发条件",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "触发条件",
+        "aliases": [
+          "触发条件"
+        ],
+        "source_record_ids": [
+          "memory:3"
+        ],
+        "evidence": [
+          "三层递阶控制：L1 控制论原则（思考方式） → L2 抽象底层逻辑（触发条件 / 判断标准 / 失败信号） → L3 落地场景核心逻辑（触发对应工具或 skill）。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:判断标准",
+      "kind": "entity",
+      "label": "判断标准",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "判断标准",
+        "aliases": [
+          "判断标准"
+        ],
+        "source_record_ids": [
+          "memory:3"
+        ],
+        "evidence": [
+          "三层递阶控制：L1 控制论原则（思考方式） → L2 抽象底层逻辑（触发条件 / 判断标准 / 失败信号） → L3 落地场景核心逻辑（触发对应工具或 skill）。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:失败信号",
+      "kind": "entity",
+      "label": "失败信号",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "失败信号",
+        "aliases": [
+          "失败信号"
+        ],
+        "source_record_ids": [
+          "memory:3"
+        ],
+        "evidence": [
+          "三层递阶控制：L1 控制论原则（思考方式） → L2 抽象底层逻辑（触发条件 / 判断标准 / 失败信号） → L3 落地场景核心逻辑（触发对应工具或 skill）。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:落地场景核心逻辑",
+      "kind": "entity",
+      "label": "落地场景核心逻辑",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "落地场景核心逻辑",
+        "aliases": [
+          "落地场景核心逻辑"
+        ],
+        "source_record_ids": [
+          "memory:3"
+        ],
+        "evidence": [
+          "三层递阶控制：L1 控制论原则（思考方式） → L2 抽象底层逻辑（触发条件 / 判断标准 / 失败信号） → L3 落地场景核心逻辑（触发对应工具或 skill）。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:触发对应工具或",
+      "kind": "entity",
+      "label": "触发对应工具或",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "触发对应工具或",
+        "aliases": [
+          "触发对应工具或"
+        ],
+        "source_record_ids": [
+          "memory:3"
+        ],
+        "evidence": [
+          "三层递阶控制：L1 控制论原则（思考方式） → L2 抽象底层逻辑（触发条件 / 判断标准 / 失败信号） → L3 落地场景核心逻辑（触发对应工具或 skill）。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:memory:6",
+      "kind": "memory",
+      "label": "记忆 #2",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "kind": "control_axiom",
+        "source": "import",
+        "pinned": true,
+        "archived": false,
+        "recall_count": 0,
+        "source_type": "memory",
+        "review_score": 0.85,
+        "source_record_id": "memory:2",
+        "summary": "系统可靠性 > 元件精度：单条记忆不必完美，但 cron 复盘 + 用户确认 + agent 执行 这条反馈回路必须通畅。",
+        "created_at": "2026-05-18T06:05:06.325128"
+      }
+    },
+    {
+      "id": "default:entity:系统可靠性",
+      "kind": "entity",
+      "label": "系统可靠性",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "系统可靠性",
+        "aliases": [
+          "系统可靠性"
+        ],
+        "source_record_ids": [
+          "memory:2"
+        ],
+        "evidence": [
+          "系统可靠性 > 元件精度：单条记忆不必完美，但 cron 复盘 + 用户确认 + agent 执行 这条反馈回路必须通畅。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:元件精度",
+      "kind": "entity",
+      "label": "元件精度",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "元件精度",
+        "aliases": [
+          "元件精度"
+        ],
+        "source_record_ids": [
+          "memory:2"
+        ],
+        "evidence": [
+          "系统可靠性 > 元件精度：单条记忆不必完美，但 cron 复盘 + 用户确认 + agent 执行 这条反馈回路必须通畅。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:单条记忆不必完美",
+      "kind": "entity",
+      "label": "单条记忆不必完美",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "单条记忆不必完美",
+        "aliases": [
+          "单条记忆不必完美"
+        ],
+        "source_record_ids": [
+          "memory:2"
+        ],
+        "evidence": [
+          "系统可靠性 > 元件精度：单条记忆不必完美，但 cron 复盘 + 用户确认 + agent 执行 这条反馈回路必须通畅。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:cron",
+      "kind": "entity",
+      "label": "cron",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "cron",
+        "aliases": [
+          "cron"
+        ],
+        "source_record_ids": [
+          "memory:2"
+        ],
+        "evidence": [
+          "系统可靠性 > 元件精度：单条记忆不必完美，但 cron 复盘 + 用户确认 + agent 执行 这条反馈回路必须通畅。"
+        ],
+        "source_type": "memory",
+        "entity_type": "concept"
+      }
+    },
+    {
+      "id": "default:entity:用户确认",
+      "kind": "entity",
+      "label": "用户确认",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "用户确认",
+        "aliases": [
+          "用户确认"
+        ],
+        "source_record_ids": [
+          "memory:2"
+        ],
+        "evidence": [
+          "系统可靠性 > 元件精度：单条记忆不必完美，但 cron 复盘 + 用户确认 + agent 执行 这条反馈回路必须通畅。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:执行",
+      "kind": "entity",
+      "label": "执行",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "执行",
+        "aliases": [
+          "执行"
+        ],
+        "source_record_ids": [
+          "memory:2",
+          "memory:1"
+        ],
+        "evidence": [
+          "系统可靠性 > 元件精度：单条记忆不必完美，但 cron 复盘 + 用户确认 + agent 执行 这条反馈回路必须通畅。",
+          "目标→状态→偏差→反馈→执行→校正：动手前先把这条闭环走一遍，明确目标、可观测状态、判定偏差的指标。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:这条反馈回路必须",
+      "kind": "entity",
+      "label": "这条反馈回路必须",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "这条反馈回路必须",
+        "aliases": [
+          "这条反馈回路必须"
+        ],
+        "source_record_ids": [
+          "memory:2"
+        ],
+        "evidence": [
+          "系统可靠性 > 元件精度：单条记忆不必完美，但 cron 复盘 + 用户确认 + agent 执行 这条反馈回路必须通畅。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:通畅",
+      "kind": "entity",
+      "label": "通畅",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "通畅",
+        "aliases": [
+          "通畅"
+        ],
+        "source_record_ids": [
+          "memory:2"
+        ],
+        "evidence": [
+          "系统可靠性 > 元件精度：单条记忆不必完美，但 cron 复盘 + 用户确认 + agent 执行 这条反馈回路必须通畅。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:memory:7",
+      "kind": "memory",
+      "label": "记忆 #1",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "kind": "control_axiom",
+        "source": "import",
+        "pinned": true,
+        "archived": false,
+        "recall_count": 0,
+        "source_type": "memory",
+        "review_score": 0.85,
+        "source_record_id": "memory:1",
+        "summary": "目标→状态→偏差→反馈→执行→校正：动手前先把这条闭环走一遍，明确目标、可观测状态、判定偏差的指标。",
+        "created_at": "2026-05-18T06:05:06.321177"
+      }
+    },
+    {
+      "id": "default:entity:状态",
+      "kind": "entity",
+      "label": "状态",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "状态",
+        "aliases": [
+          "状态"
+        ],
+        "source_record_ids": [
+          "memory:1",
+          "runtime:turn-context"
+        ],
+        "evidence": [
+          "目标→状态→偏差→反馈→执行→校正：动手前先把这条闭环走一遍，明确目标、可观测状态、判定偏差的指标。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:偏差",
+      "kind": "entity",
+      "label": "偏差",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "偏差",
+        "aliases": [
+          "偏差"
+        ],
+        "source_record_ids": [
+          "memory:1"
+        ],
+        "evidence": [
+          "目标→状态→偏差→反馈→执行→校正：动手前先把这条闭环走一遍，明确目标、可观测状态、判定偏差的指标。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:反馈",
+      "kind": "entity",
+      "label": "反馈",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "反馈",
+        "aliases": [
+          "反馈"
+        ],
+        "source_record_ids": [
+          "memory:1"
+        ],
+        "evidence": [
+          "目标→状态→偏差→反馈→执行→校正：动手前先把这条闭环走一遍，明确目标、可观测状态、判定偏差的指标。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:校正",
+      "kind": "entity",
+      "label": "校正",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "校正",
+        "aliases": [
+          "校正"
+        ],
+        "source_record_ids": [
+          "memory:1"
+        ],
+        "evidence": [
+          "目标→状态→偏差→反馈→执行→校正：动手前先把这条闭环走一遍，明确目标、可观测状态、判定偏差的指标。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:动手前先把这条闭",
+      "kind": "entity",
+      "label": "动手前先把这条闭",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "动手前先把这条闭",
+        "aliases": [
+          "动手前先把这条闭"
+        ],
+        "source_record_ids": [
+          "memory:1"
+        ],
+        "evidence": [
+          "目标→状态→偏差→反馈→执行→校正：动手前先把这条闭环走一遍，明确目标、可观测状态、判定偏差的指标。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:环走一遍",
+      "kind": "entity",
+      "label": "环走一遍",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "环走一遍",
+        "aliases": [
+          "环走一遍"
+        ],
+        "source_record_ids": [
+          "memory:1"
+        ],
+        "evidence": [
+          "目标→状态→偏差→反馈→执行→校正：动手前先把这条闭环走一遍，明确目标、可观测状态、判定偏差的指标。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:明确目标",
+      "kind": "entity",
+      "label": "明确目标",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "明确目标",
+        "aliases": [
+          "明确目标"
+        ],
+        "source_record_ids": [
+          "memory:1"
+        ],
+        "evidence": [
+          "目标→状态→偏差→反馈→执行→校正：动手前先把这条闭环走一遍，明确目标、可观测状态、判定偏差的指标。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:可观测状态",
+      "kind": "entity",
+      "label": "可观测状态",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "可观测状态",
+        "aliases": [
+          "可观测状态"
+        ],
+        "source_record_ids": [
+          "memory:1"
+        ],
+        "evidence": [
+          "目标→状态→偏差→反馈→执行→校正：动手前先把这条闭环走一遍，明确目标、可观测状态、判定偏差的指标。"
+        ],
+        "source_type": "memory",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:runtime:8",
+      "kind": "context",
+      "label": "TurnContext / Runtime",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "priority": "high",
+        "kind": "context",
+        "source_type": "runtime",
+        "review_score": 0.85,
+        "source_record_id": "runtime:turn-context",
+        "summary": "Agent turn、runtime 状态、工具调用和消息路由。",
+        "created_at": null
+      }
+    },
+    {
+      "id": "default:entity:runtime",
+      "kind": "entity",
+      "label": "runtime",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "runtime",
+        "aliases": [
+          "runtime"
+        ],
+        "source_record_ids": [
+          "runtime:turn-context"
+        ],
+        "evidence": [
+          "TurnContext, RuntimeSnapshot, tool registry, gateway manager"
+        ],
+        "source_type": "runtime",
+        "entity_type": "system"
+      }
+    },
+    {
+      "id": "default:entity:turn-context",
+      "kind": "entity",
+      "label": "turn_context",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "turn context",
+        "aliases": [
+          "turn_context"
+        ],
+        "source_record_ids": [
+          "runtime:turn-context"
+        ],
+        "evidence": [
+          "Agent turn、runtime 状态、工具调用和消息路由。"
+        ],
+        "source_type": "runtime",
+        "entity_type": "system"
+      }
+    },
+    {
+      "id": "default:entity:turncontext",
+      "kind": "entity",
+      "label": "TurnContext",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "turncontext",
+        "aliases": [
+          "TurnContext"
+        ],
+        "source_record_ids": [
+          "runtime:turn-context"
+        ],
+        "evidence": [
+          "TurnContext, RuntimeSnapshot, tool registry, gateway manager"
+        ],
+        "source_type": "runtime",
+        "entity_type": "system"
+      }
+    },
+    {
+      "id": "default:entity:turn",
+      "kind": "entity",
+      "label": "turn",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "turn",
+        "aliases": [
+          "turn"
+        ],
+        "source_record_ids": [
+          "runtime:turn-context"
+        ],
+        "evidence": [
+          "TurnContext, RuntimeSnapshot, tool registry, gateway manager"
+        ],
+        "source_type": "runtime",
+        "entity_type": "concept"
+      }
+    },
+    {
+      "id": "default:entity:工具调用和消息路",
+      "kind": "entity",
+      "label": "工具调用和消息路",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "工具调用和消息路",
+        "aliases": [
+          "工具调用和消息路"
+        ],
+        "source_record_ids": [
+          "runtime:turn-context"
+        ],
+        "evidence": [
+          "Agent turn、runtime 状态、工具调用和消息路由。"
+        ],
+        "source_type": "runtime",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:runtimesnapshot",
+      "kind": "entity",
+      "label": "RuntimeSnapshot",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "runtimesnapshot",
+        "aliases": [
+          "RuntimeSnapshot"
+        ],
+        "source_record_ids": [
+          "runtime:turn-context"
+        ],
+        "evidence": [
+          "TurnContext, RuntimeSnapshot, tool registry, gateway manager"
+        ],
+        "source_type": "runtime",
+        "entity_type": "system"
+      }
+    },
+    {
+      "id": "default:entity:tool",
+      "kind": "entity",
+      "label": "tool",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "tool",
+        "aliases": [
+          "tool"
+        ],
+        "source_record_ids": [
+          "runtime:turn-context"
+        ],
+        "evidence": [
+          "TurnContext, RuntimeSnapshot, tool registry, gateway manager"
+        ],
+        "source_type": "runtime",
+        "entity_type": "concept"
+      }
+    },
+    {
+      "id": "default:entity:registry",
+      "kind": "entity",
+      "label": "registry",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "registry",
+        "aliases": [
+          "registry"
+        ],
+        "source_record_ids": [
+          "runtime:turn-context"
+        ],
+        "evidence": [
+          "TurnContext, RuntimeSnapshot, tool registry, gateway manager"
+        ],
+        "source_type": "runtime",
+        "entity_type": "concept"
+      }
+    },
+    {
+      "id": "default:entity:gateway",
+      "kind": "entity",
+      "label": "gateway",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "gateway",
+        "aliases": [
+          "gateway"
+        ],
+        "source_record_ids": [
+          "runtime:turn-context"
+        ],
+        "evidence": [
+          "TurnContext, RuntimeSnapshot, tool registry, gateway manager"
+        ],
+        "source_type": "runtime",
+        "entity_type": "concept"
+      }
+    },
+    {
+      "id": "default:entity:manager",
+      "kind": "entity",
+      "label": "manager",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "manager",
+        "aliases": [
+          "manager"
+        ],
+        "source_record_ids": [
+          "runtime:turn-context"
+        ],
+        "evidence": [
+          "TurnContext, RuntimeSnapshot, tool registry, gateway manager"
+        ],
+        "source_type": "runtime",
+        "entity_type": "concept"
+      }
+    },
+    {
+      "id": "default:manual:9",
+      "kind": "policy",
+      "label": "图谱把关策略",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "priority": "high",
+        "kind": "policy",
+        "source_type": "manual",
+        "review_score": 0.88,
+        "source_record_id": "manual:graph-policy",
+        "summary": "先抽取，再让 LLM 审核，最后生成思维导图。",
+        "created_at": null
+      }
+    },
+    {
+      "id": "default:entity:policy",
+      "kind": "entity",
+      "label": "policy",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "policy",
+        "aliases": [
+          "policy"
+        ],
+        "source_record_ids": [
+          "manual:graph-policy"
+        ],
+        "evidence": [
+          "先抽取，再让 LLM 审核，最后生成思维导图。"
+        ],
+        "source_type": "manual",
+        "entity_type": "concept"
+      }
+    },
+    {
+      "id": "default:entity:llm-gate",
+      "kind": "entity",
+      "label": "llm_gate",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "llm gate",
+        "aliases": [
+          "llm_gate"
+        ],
+        "source_record_ids": [
+          "manual:graph-policy"
+        ],
+        "evidence": [
+          "先抽取，再让 LLM 审核，最后生成思维导图。"
+        ],
+        "source_type": "manual",
+        "entity_type": "concept"
+      }
+    },
+    {
+      "id": "default:entity:mindmap",
+      "kind": "entity",
+      "label": "mindmap",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "mindmap",
+        "aliases": [
+          "mindmap"
+        ],
+        "source_record_ids": [
+          "manual:graph-policy"
+        ],
+        "evidence": [
+          "先抽取，再让 LLM 审核，最后生成思维导图。"
+        ],
+        "source_type": "manual",
+        "entity_type": "concept"
+      }
+    },
+    {
+      "id": "default:entity:图谱把关策略",
+      "kind": "entity",
+      "label": "图谱把关策略",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "图谱把关策略",
+        "aliases": [
+          "图谱把关策略"
+        ],
+        "source_record_ids": [
+          "manual:graph-policy"
+        ],
+        "evidence": [
+          "先抽取，再让 LLM 审核，最后生成思维导图。"
+        ],
+        "source_type": "manual",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:先抽取",
+      "kind": "entity",
+      "label": "先抽取",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "先抽取",
+        "aliases": [
+          "先抽取"
+        ],
+        "source_record_ids": [
+          "manual:graph-policy"
+        ],
+        "evidence": [
+          "先抽取，再让 LLM 审核，最后生成思维导图。"
+        ],
+        "source_type": "manual",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:再让",
+      "kind": "entity",
+      "label": "再让",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "再让",
+        "aliases": [
+          "再让"
+        ],
+        "source_record_ids": [
+          "manual:graph-policy"
+        ],
+        "evidence": [
+          "先抽取，再让 LLM 审核，最后生成思维导图。"
+        ],
+        "source_type": "manual",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:llm",
+      "kind": "entity",
+      "label": "LLM",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "llm",
+        "aliases": [
+          "LLM"
+        ],
+        "source_record_ids": [
+          "manual:graph-policy"
+        ],
+        "evidence": [
+          "LLM should review extracted items before they become graph nodes."
+        ],
+        "source_type": "manual",
+        "entity_type": "concept"
+      }
+    },
+    {
+      "id": "default:entity:审核",
+      "kind": "entity",
+      "label": "审核",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "审核",
+        "aliases": [
+          "审核"
+        ],
+        "source_record_ids": [
+          "manual:graph-policy"
+        ],
+        "evidence": [
+          "先抽取，再让 LLM 审核，最后生成思维导图。"
+        ],
+        "source_type": "manual",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:最后生成思维导图",
+      "kind": "entity",
+      "label": "最后生成思维导图",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "最后生成思维导图",
+        "aliases": [
+          "最后生成思维导图"
+        ],
+        "source_record_ids": [
+          "manual:graph-policy"
+        ],
+        "evidence": [
+          "先抽取，再让 LLM 审核，最后生成思维导图。"
+        ],
+        "source_type": "manual",
+        "entity_type": "topic"
+      }
+    },
+    {
+      "id": "default:entity:should",
+      "kind": "entity",
+      "label": "should",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "should",
+        "aliases": [
+          "should"
+        ],
+        "source_record_ids": [
+          "manual:graph-policy"
+        ],
+        "evidence": [
+          "LLM should review extracted items before they become graph nodes."
+        ],
+        "source_type": "manual",
+        "entity_type": "concept"
+      }
+    },
+    {
+      "id": "default:entity:review",
+      "kind": "entity",
+      "label": "review",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "review",
+        "aliases": [
+          "review"
+        ],
+        "source_record_ids": [
+          "manual:graph-policy"
+        ],
+        "evidence": [
+          "LLM should review extracted items before they become graph nodes."
+        ],
+        "source_type": "manual",
+        "entity_type": "concept"
+      }
+    },
+    {
+      "id": "default:entity:extracted",
+      "kind": "entity",
+      "label": "extracted",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "extracted",
+        "aliases": [
+          "extracted"
+        ],
+        "source_record_ids": [
+          "manual:graph-policy"
+        ],
+        "evidence": [
+          "LLM should review extracted items before they become graph nodes."
+        ],
+        "source_type": "manual",
+        "entity_type": "concept"
+      }
+    },
+    {
+      "id": "default:entity:items",
+      "kind": "entity",
+      "label": "items",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "items",
+        "aliases": [
+          "items"
+        ],
+        "source_record_ids": [
+          "manual:graph-policy"
+        ],
+        "evidence": [
+          "LLM should review extracted items before they become graph nodes."
+        ],
+        "source_type": "manual",
+        "entity_type": "concept"
+      }
+    },
+    {
+      "id": "default:entity:before",
+      "kind": "entity",
+      "label": "before",
+      "knowledge_base_id": "default",
+      "attrs": {
+        "canonical_name": "before",
+        "aliases": [
+          "before"
+        ],
+        "source_record_ids": [
+          "manual:graph-policy"
+        ],
+        "evidence": [
+          "LLM should review extracted items before they become graph nodes."
+        ],
+        "source_type": "manual",
+        "entity_type": "concept"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "default:memory:1",
+      "target": "default:entity:control-axiom",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:7",
+        "evidence": "chunk:memory:7:1",
+        "source_chunk_ids": [
+          "chunk:memory:7:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:1",
+      "target": "default:entity:import",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:7",
+        "evidence": "chunk:memory:7:1",
+        "source_chunk_ids": [
+          "chunk:memory:7:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:1",
+      "target": "default:entity:default",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:7",
+        "evidence": "chunk:memory:7:1",
+        "source_chunk_ids": [
+          "chunk:memory:7:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:1",
+      "target": "default:entity:记忆",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:7",
+        "evidence": "chunk:memory:7:1",
+        "source_chunk_ids": [
+          "chunk:memory:7:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:1",
+      "target": "default:entity:先稳定再智能",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:7",
+        "evidence": "chunk:memory:7:1",
+        "source_chunk_ids": [
+          "chunk:memory:7:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:1",
+      "target": "default:entity:已知",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:7",
+        "evidence": "chunk:memory:7:1",
+        "source_chunk_ids": [
+          "chunk:memory:7:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:1",
+      "target": "default:entity:bug",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:7",
+        "evidence": "chunk:memory:7:1",
+        "source_chunk_ids": [
+          "chunk:memory:7:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:1",
+      "target": "default:entity:时间漂移",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:7",
+        "evidence": "chunk:memory:7:1",
+        "source_chunk_ids": [
+          "chunk:memory:7:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:1",
+      "target": "default:entity:检索错路径未修前",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:7",
+        "evidence": "chunk:memory:7:1",
+        "source_chunk_ids": [
+          "chunk:memory:7:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:1",
+      "target": "default:entity:不引入新能力",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:7",
+        "evidence": "chunk:memory:7:1",
+        "source_chunk_ids": [
+          "chunk:memory:7:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:1",
+      "target": "default:entity:这是控制论里",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:7",
+        "evidence": "chunk:memory:7:1",
+        "source_chunk_ids": [
+          "chunk:memory:7:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:1",
+      "target": "default:entity:先校正偏差再扩展",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:7",
+        "evidence": "chunk:memory:7:1",
+        "source_chunk_ids": [
+          "chunk:memory:7:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:1",
+      "target": "default:entity:目标",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:7",
+        "evidence": "chunk:memory:7:1",
+        "source_chunk_ids": [
+          "chunk:memory:7:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:1",
+      "target": "default:entity:的直译",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:7",
+        "evidence": "chunk:memory:7:1",
+        "source_chunk_ids": [
+          "chunk:memory:7:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:entity:先稳定再智能",
+      "target": "default:entity:已知",
+      "kind": "related_to",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:7",
+        "evidence": "先稳定再智能：已知 bug、时间漂移、检索错路径未修前不引入新能力——这是控制论里 \"先校正偏差再扩展目标\" 的直译。.",
+        "source_chunk_ids": [
+          "chunk:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:2",
+      "target": "default:entity:control-axiom",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:6",
+        "evidence": "chunk:memory:6:1",
+        "source_chunk_ids": [
+          "chunk:memory:6:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:2",
+      "target": "default:entity:import",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:6",
+        "evidence": "chunk:memory:6:1",
+        "source_chunk_ids": [
+          "chunk:memory:6:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:2",
+      "target": "default:entity:default",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:6",
+        "evidence": "chunk:memory:6:1",
+        "source_chunk_ids": [
+          "chunk:memory:6:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:2",
+      "target": "default:entity:记忆",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:6",
+        "evidence": "chunk:memory:6:1",
+        "source_chunk_ids": [
+          "chunk:memory:6:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:2",
+      "target": "default:entity:skill",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:6",
+        "evidence": "chunk:memory:6:1",
+        "source_chunk_ids": [
+          "chunk:memory:6:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:2",
+      "target": "default:entity:延迟梳理",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:6",
+        "evidence": "chunk:memory:6:1",
+        "source_chunk_ids": [
+          "chunk:memory:6:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:2",
+      "target": "default:entity:在创建时不要强行",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:6",
+        "evidence": "chunk:memory:6:1",
+        "source_chunk_ids": [
+          "chunk:memory:6:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:2",
+      "target": "default:entity:用控制论梳理",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:6",
+        "evidence": "chunk:memory:6:1",
+        "source_chunk_ids": [
+          "chunk:memory:6:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:2",
+      "target": "default:entity:等到一天工作完成",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:6",
+        "evidence": "chunk:memory:6:1",
+        "source_chunk_ids": [
+          "chunk:memory:6:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:2",
+      "target": "default:entity:或阶段结束",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:6",
+        "evidence": "chunk:memory:6:1",
+        "source_chunk_ids": [
+          "chunk:memory:6:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:2",
+      "target": "default:entity:再把",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:6",
+        "evidence": "chunk:memory:6:1",
+        "source_chunk_ids": [
+          "chunk:memory:6:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:2",
+      "target": "default:entity:memory",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:6",
+        "evidence": "chunk:memory:6:1",
+        "source_chunk_ids": [
+          "chunk:memory:6:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:2",
+      "target": "default:entity:一起按控制论闭环",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:6",
+        "evidence": "chunk:memory:6:1",
+        "source_chunk_ids": [
+          "chunk:memory:6:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:2",
+      "target": "default:entity:复盘",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:6",
+        "evidence": "chunk:memory:6:1",
+        "source_chunk_ids": [
+          "chunk:memory:6:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:entity:skill",
+      "target": "default:entity:延迟梳理",
+      "kind": "related_to",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:6",
+        "evidence": "skill 延迟梳理：skill 在创建时不要强行用控制论梳理；等到一天工作完成或阶段结束，再把 memory + skill 一起按控制论闭环复盘。.",
+        "source_chunk_ids": [
+          "chunk:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:3",
+      "target": "default:entity:control-axiom",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:5",
+        "evidence": "chunk:memory:5:1",
+        "source_chunk_ids": [
+          "chunk:memory:5:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:3",
+      "target": "default:entity:import",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:5",
+        "evidence": "chunk:memory:5:1",
+        "source_chunk_ids": [
+          "chunk:memory:5:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:3",
+      "target": "default:entity:default",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:5",
+        "evidence": "chunk:memory:5:1",
+        "source_chunk_ids": [
+          "chunk:memory:5:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:3",
+      "target": "default:entity:记忆",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:5",
+        "evidence": "chunk:memory:5:1",
+        "source_chunk_ids": [
+          "chunk:memory:5:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:3",
+      "target": "default:entity:记忆只存核心逻辑",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:5",
+        "evidence": "chunk:memory:5:1",
+        "source_chunk_ids": [
+          "chunk:memory:5:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:3",
+      "target": "default:entity:一次性细节",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:5",
+        "evidence": "chunk:memory:5:1",
+        "source_chunk_ids": [
+          "chunk:memory:5:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:3",
+      "target": "default:entity:聊天日志",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:5",
+        "evidence": "chunk:memory:5:1",
+        "source_chunk_ids": [
+          "chunk:memory:5:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:3",
+      "target": "default:entity:临时上下文不进记",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:5",
+        "evidence": "chunk:memory:5:1",
+        "source_chunk_ids": [
+          "chunk:memory:5:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:3",
+      "target": "default:entity:忆体",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:5",
+        "evidence": "chunk:memory:5:1",
+        "source_chunk_ids": [
+          "chunk:memory:5:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:3",
+      "target": "default:entity:进得来的必须是可",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:5",
+        "evidence": "chunk:memory:5:1",
+        "source_chunk_ids": [
+          "chunk:memory:5:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:3",
+      "target": "default:entity:在未来同类场景下",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:5",
+        "evidence": "chunk:memory:5:1",
+        "source_chunk_ids": [
+          "chunk:memory:5:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:3",
+      "target": "default:entity:复用的逻辑",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:5",
+        "evidence": "chunk:memory:5:1",
+        "source_chunk_ids": [
+          "chunk:memory:5:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:entity:记忆",
+      "target": "default:entity:记忆只存核心逻辑",
+      "kind": "related_to",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:5",
+        "evidence": "记忆只存核心逻辑：一次性细节、聊天日志、临时上下文不进记忆体；进得来的必须是可在未来同类场景下复用的逻辑。.",
+        "source_chunk_ids": [
+          "chunk:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:4",
+      "target": "default:entity:control-axiom",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:4",
+        "evidence": "chunk:memory:4:1",
+        "source_chunk_ids": [
+          "chunk:memory:4:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:4",
+      "target": "default:entity:import",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:4",
+        "evidence": "chunk:memory:4:1",
+        "source_chunk_ids": [
+          "chunk:memory:4:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:4",
+      "target": "default:entity:default",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:4",
+        "evidence": "chunk:memory:4:1",
+        "source_chunk_ids": [
+          "chunk:memory:4:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:4",
+      "target": "default:entity:记忆",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:4",
+        "evidence": "chunk:memory:4:1",
+        "source_chunk_ids": [
+          "chunk:memory:4:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:4",
+      "target": "default:entity:综合集成",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:4",
+        "evidence": "chunk:memory:4:1",
+        "source_chunk_ids": [
+          "chunk:memory:4:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:4",
+      "target": "default:entity:定性",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:4",
+        "evidence": "chunk:memory:4:1",
+        "source_chunk_ids": [
+          "chunk:memory:4:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:4",
+      "target": "default:entity:定量",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:4",
+        "evidence": "chunk:memory:4:1",
+        "source_chunk_ids": [
+          "chunk:memory:4:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:4",
+      "target": "default:entity:用户经验是定性",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:4",
+        "evidence": "chunk:memory:4:1",
+        "source_chunk_ids": [
+          "chunk:memory:4:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:4",
+      "target": "default:entity:工具调用统计是定",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:4",
+        "evidence": "chunk:memory:4:1",
+        "source_chunk_ids": [
+          "chunk:memory:4:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:4",
+      "target": "default:entity:agent",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:4",
+        "evidence": "chunk:memory:4:1",
+        "source_chunk_ids": [
+          "chunk:memory:4:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:4",
+      "target": "default:entity:把两者合成模型",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:4",
+        "evidence": "chunk:memory:4:1",
+        "source_chunk_ids": [
+          "chunk:memory:4:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:4",
+      "target": "default:entity:最后由用户确认收",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:4",
+        "evidence": "chunk:memory:4:1",
+        "source_chunk_ids": [
+          "chunk:memory:4:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:entity:综合集成",
+      "target": "default:entity:定性",
+      "kind": "related_to",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:4",
+        "evidence": "综合集成（定性 + 定量）：用户经验是定性，工具调用统计是定量，agent 把两者合成模型，最后由用户确认收敛。.",
+        "source_chunk_ids": [
+          "chunk:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:5",
+      "target": "default:entity:control-axiom",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:3",
+        "evidence": "chunk:memory:3:1",
+        "source_chunk_ids": [
+          "chunk:memory:3:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:5",
+      "target": "default:entity:import",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:3",
+        "evidence": "chunk:memory:3:1",
+        "source_chunk_ids": [
+          "chunk:memory:3:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:5",
+      "target": "default:entity:default",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:3",
+        "evidence": "chunk:memory:3:1",
+        "source_chunk_ids": [
+          "chunk:memory:3:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:5",
+      "target": "default:entity:记忆",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:3",
+        "evidence": "chunk:memory:3:1",
+        "source_chunk_ids": [
+          "chunk:memory:3:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:5",
+      "target": "default:entity:三层递阶控制",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:3",
+        "evidence": "chunk:memory:3:1",
+        "source_chunk_ids": [
+          "chunk:memory:3:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:5",
+      "target": "default:entity:控制论原则",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:3",
+        "evidence": "chunk:memory:3:1",
+        "source_chunk_ids": [
+          "chunk:memory:3:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:5",
+      "target": "default:entity:思考方式",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:3",
+        "evidence": "chunk:memory:3:1",
+        "source_chunk_ids": [
+          "chunk:memory:3:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:5",
+      "target": "default:entity:抽象底层逻辑",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:3",
+        "evidence": "chunk:memory:3:1",
+        "source_chunk_ids": [
+          "chunk:memory:3:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:5",
+      "target": "default:entity:触发条件",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:3",
+        "evidence": "chunk:memory:3:1",
+        "source_chunk_ids": [
+          "chunk:memory:3:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:5",
+      "target": "default:entity:判断标准",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:3",
+        "evidence": "chunk:memory:3:1",
+        "source_chunk_ids": [
+          "chunk:memory:3:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:5",
+      "target": "default:entity:失败信号",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:3",
+        "evidence": "chunk:memory:3:1",
+        "source_chunk_ids": [
+          "chunk:memory:3:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:5",
+      "target": "default:entity:落地场景核心逻辑",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:3",
+        "evidence": "chunk:memory:3:1",
+        "source_chunk_ids": [
+          "chunk:memory:3:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:5",
+      "target": "default:entity:触发对应工具或",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:3",
+        "evidence": "chunk:memory:3:1",
+        "source_chunk_ids": [
+          "chunk:memory:3:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:5",
+      "target": "default:entity:skill",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:3",
+        "evidence": "chunk:memory:3:1",
+        "source_chunk_ids": [
+          "chunk:memory:3:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:entity:三层递阶控制",
+      "target": "default:entity:控制论原则",
+      "kind": "related_to",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:3",
+        "evidence": "三层递阶控制：L1 控制论原则（思考方式） → L2 抽象底层逻辑（触发条件 / 判断标准 / 失败信号） → L3 落地场景核心逻辑（触发对应工具或 skill）。.",
+        "source_chunk_ids": [
+          "chunk:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:6",
+      "target": "default:entity:control-axiom",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:2",
+        "evidence": "chunk:memory:2:1",
+        "source_chunk_ids": [
+          "chunk:memory:2:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:6",
+      "target": "default:entity:import",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:2",
+        "evidence": "chunk:memory:2:1",
+        "source_chunk_ids": [
+          "chunk:memory:2:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:6",
+      "target": "default:entity:default",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:2",
+        "evidence": "chunk:memory:2:1",
+        "source_chunk_ids": [
+          "chunk:memory:2:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:6",
+      "target": "default:entity:记忆",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:2",
+        "evidence": "chunk:memory:2:1",
+        "source_chunk_ids": [
+          "chunk:memory:2:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:6",
+      "target": "default:entity:系统可靠性",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:2",
+        "evidence": "chunk:memory:2:1",
+        "source_chunk_ids": [
+          "chunk:memory:2:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:6",
+      "target": "default:entity:元件精度",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:2",
+        "evidence": "chunk:memory:2:1",
+        "source_chunk_ids": [
+          "chunk:memory:2:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:6",
+      "target": "default:entity:单条记忆不必完美",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:2",
+        "evidence": "chunk:memory:2:1",
+        "source_chunk_ids": [
+          "chunk:memory:2:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:6",
+      "target": "default:entity:cron",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:2",
+        "evidence": "chunk:memory:2:1",
+        "source_chunk_ids": [
+          "chunk:memory:2:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:6",
+      "target": "default:entity:复盘",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:2",
+        "evidence": "chunk:memory:2:1",
+        "source_chunk_ids": [
+          "chunk:memory:2:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:6",
+      "target": "default:entity:用户确认",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:2",
+        "evidence": "chunk:memory:2:1",
+        "source_chunk_ids": [
+          "chunk:memory:2:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:6",
+      "target": "default:entity:agent",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:2",
+        "evidence": "chunk:memory:2:1",
+        "source_chunk_ids": [
+          "chunk:memory:2:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:6",
+      "target": "default:entity:执行",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:2",
+        "evidence": "chunk:memory:2:1",
+        "source_chunk_ids": [
+          "chunk:memory:2:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:6",
+      "target": "default:entity:这条反馈回路必须",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:2",
+        "evidence": "chunk:memory:2:1",
+        "source_chunk_ids": [
+          "chunk:memory:2:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:6",
+      "target": "default:entity:通畅",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:2",
+        "evidence": "chunk:memory:2:1",
+        "source_chunk_ids": [
+          "chunk:memory:2:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:entity:记忆",
+      "target": "default:entity:系统可靠性",
+      "kind": "related_to",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:2",
+        "evidence": "系统可靠性 > 元件精度：单条记忆不必完美，但 cron 复盘 + 用户确认 + agent 执行 这条反馈回路必须通畅。.",
+        "source_chunk_ids": [
+          "chunk:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:7",
+      "target": "default:entity:control-axiom",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:1",
+        "evidence": "chunk:memory:1:1",
+        "source_chunk_ids": [
+          "chunk:memory:1:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:7",
+      "target": "default:entity:import",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:1",
+        "evidence": "chunk:memory:1:1",
+        "source_chunk_ids": [
+          "chunk:memory:1:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:7",
+      "target": "default:entity:default",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:1",
+        "evidence": "chunk:memory:1:1",
+        "source_chunk_ids": [
+          "chunk:memory:1:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:7",
+      "target": "default:entity:记忆",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:1",
+        "evidence": "chunk:memory:1:1",
+        "source_chunk_ids": [
+          "chunk:memory:1:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:7",
+      "target": "default:entity:目标",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:1",
+        "evidence": "chunk:memory:1:1",
+        "source_chunk_ids": [
+          "chunk:memory:1:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:7",
+      "target": "default:entity:状态",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:1",
+        "evidence": "chunk:memory:1:1",
+        "source_chunk_ids": [
+          "chunk:memory:1:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:7",
+      "target": "default:entity:偏差",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:1",
+        "evidence": "chunk:memory:1:1",
+        "source_chunk_ids": [
+          "chunk:memory:1:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:7",
+      "target": "default:entity:反馈",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:1",
+        "evidence": "chunk:memory:1:1",
+        "source_chunk_ids": [
+          "chunk:memory:1:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:7",
+      "target": "default:entity:执行",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:1",
+        "evidence": "chunk:memory:1:1",
+        "source_chunk_ids": [
+          "chunk:memory:1:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:7",
+      "target": "default:entity:校正",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:1",
+        "evidence": "chunk:memory:1:1",
+        "source_chunk_ids": [
+          "chunk:memory:1:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:7",
+      "target": "default:entity:动手前先把这条闭",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:1",
+        "evidence": "chunk:memory:1:1",
+        "source_chunk_ids": [
+          "chunk:memory:1:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:7",
+      "target": "default:entity:环走一遍",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:1",
+        "evidence": "chunk:memory:1:1",
+        "source_chunk_ids": [
+          "chunk:memory:1:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:7",
+      "target": "default:entity:明确目标",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:1",
+        "evidence": "chunk:memory:1:1",
+        "source_chunk_ids": [
+          "chunk:memory:1:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:memory:7",
+      "target": "default:entity:可观测状态",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:1",
+        "evidence": "chunk:memory:1:1",
+        "source_chunk_ids": [
+          "chunk:memory:1:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:entity:目标",
+      "target": "default:entity:状态",
+      "kind": "related_to",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "memory:1",
+        "evidence": "目标→状态→偏差→反馈→执行→校正：动手前先把这条闭环走一遍，明确目标、可观测状态、判定偏差的指标。.",
+        "source_chunk_ids": [
+          "chunk:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:runtime:8",
+      "target": "default:entity:runtime",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "runtime:turn-context",
+        "evidence": "chunk:runtime:turn-context:1",
+        "source_chunk_ids": [
+          "chunk:runtime:turn-context:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:runtime:8",
+      "target": "default:entity:turn-context",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "runtime:turn-context",
+        "evidence": "chunk:runtime:turn-context:1",
+        "source_chunk_ids": [
+          "chunk:runtime:turn-context:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:runtime:8",
+      "target": "default:entity:agent",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "runtime:turn-context",
+        "evidence": "chunk:runtime:turn-context:1",
+        "source_chunk_ids": [
+          "chunk:runtime:turn-context:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:runtime:8",
+      "target": "default:entity:turncontext",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "runtime:turn-context",
+        "evidence": "chunk:runtime:turn-context:1",
+        "source_chunk_ids": [
+          "chunk:runtime:turn-context:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:runtime:8",
+      "target": "default:entity:turn",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "runtime:turn-context",
+        "evidence": "chunk:runtime:turn-context:1",
+        "source_chunk_ids": [
+          "chunk:runtime:turn-context:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:runtime:8",
+      "target": "default:entity:状态",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "runtime:turn-context",
+        "evidence": "chunk:runtime:turn-context:1",
+        "source_chunk_ids": [
+          "chunk:runtime:turn-context:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:runtime:8",
+      "target": "default:entity:工具调用和消息路",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "runtime:turn-context",
+        "evidence": "chunk:runtime:turn-context:1",
+        "source_chunk_ids": [
+          "chunk:runtime:turn-context:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:runtime:8",
+      "target": "default:entity:runtimesnapshot",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "runtime:turn-context",
+        "evidence": "chunk:runtime:turn-context:1",
+        "source_chunk_ids": [
+          "chunk:runtime:turn-context:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:runtime:8",
+      "target": "default:entity:tool",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "runtime:turn-context",
+        "evidence": "chunk:runtime:turn-context:1",
+        "source_chunk_ids": [
+          "chunk:runtime:turn-context:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:runtime:8",
+      "target": "default:entity:registry",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "runtime:turn-context",
+        "evidence": "chunk:runtime:turn-context:1",
+        "source_chunk_ids": [
+          "chunk:runtime:turn-context:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:runtime:8",
+      "target": "default:entity:gateway",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "runtime:turn-context",
+        "evidence": "chunk:runtime:turn-context:1",
+        "source_chunk_ids": [
+          "chunk:runtime:turn-context:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:runtime:8",
+      "target": "default:entity:manager",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "runtime:turn-context",
+        "evidence": "chunk:runtime:turn-context:1",
+        "source_chunk_ids": [
+          "chunk:runtime:turn-context:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:entity:runtime",
+      "target": "default:entity:turncontext",
+      "kind": "related_to",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "runtime:turn-context",
+        "evidence": "TurnContext / Runtime.",
+        "source_chunk_ids": [
+          "chunk:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:entity:runtime",
+      "target": "default:entity:agent",
+      "kind": "related_to",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "runtime:turn-context",
+        "evidence": "Agent turn、runtime 状态、工具调用和消息路由。.",
+        "source_chunk_ids": [],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:manual:9",
+      "target": "default:entity:policy",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "manual:graph-policy",
+        "evidence": "chunk:manual:graph-policy:1",
+        "source_chunk_ids": [
+          "chunk:manual:graph-policy:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:manual:9",
+      "target": "default:entity:llm-gate",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "manual:graph-policy",
+        "evidence": "chunk:manual:graph-policy:1",
+        "source_chunk_ids": [
+          "chunk:manual:graph-policy:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:manual:9",
+      "target": "default:entity:mindmap",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "manual:graph-policy",
+        "evidence": "chunk:manual:graph-policy:1",
+        "source_chunk_ids": [
+          "chunk:manual:graph-policy:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:manual:9",
+      "target": "default:entity:图谱把关策略",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "manual:graph-policy",
+        "evidence": "chunk:manual:graph-policy:1",
+        "source_chunk_ids": [
+          "chunk:manual:graph-policy:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:manual:9",
+      "target": "default:entity:先抽取",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "manual:graph-policy",
+        "evidence": "chunk:manual:graph-policy:1",
+        "source_chunk_ids": [
+          "chunk:manual:graph-policy:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:manual:9",
+      "target": "default:entity:再让",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "manual:graph-policy",
+        "evidence": "chunk:manual:graph-policy:1",
+        "source_chunk_ids": [
+          "chunk:manual:graph-policy:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:manual:9",
+      "target": "default:entity:llm",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "manual:graph-policy",
+        "evidence": "chunk:manual:graph-policy:1",
+        "source_chunk_ids": [
+          "chunk:manual:graph-policy:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:manual:9",
+      "target": "default:entity:审核",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "manual:graph-policy",
+        "evidence": "chunk:manual:graph-policy:1",
+        "source_chunk_ids": [
+          "chunk:manual:graph-policy:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:manual:9",
+      "target": "default:entity:最后生成思维导图",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "manual:graph-policy",
+        "evidence": "chunk:manual:graph-policy:1",
+        "source_chunk_ids": [
+          "chunk:manual:graph-policy:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:manual:9",
+      "target": "default:entity:should",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "manual:graph-policy",
+        "evidence": "chunk:manual:graph-policy:1",
+        "source_chunk_ids": [
+          "chunk:manual:graph-policy:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:manual:9",
+      "target": "default:entity:review",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "manual:graph-policy",
+        "evidence": "chunk:manual:graph-policy:1",
+        "source_chunk_ids": [
+          "chunk:manual:graph-policy:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:manual:9",
+      "target": "default:entity:extracted",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "manual:graph-policy",
+        "evidence": "chunk:manual:graph-policy:1",
+        "source_chunk_ids": [
+          "chunk:manual:graph-policy:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:manual:9",
+      "target": "default:entity:items",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "manual:graph-policy",
+        "evidence": "chunk:manual:graph-policy:1",
+        "source_chunk_ids": [
+          "chunk:manual:graph-policy:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:manual:9",
+      "target": "default:entity:before",
+      "kind": "mentions_entity",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "manual:graph-policy",
+        "evidence": "chunk:manual:graph-policy:1",
+        "source_chunk_ids": [
+          "chunk:manual:graph-policy:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:entity:先抽取",
+      "target": "default:entity:再让",
+      "kind": "related_to",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "manual:graph-policy",
+        "evidence": "先抽取，再让 LLM 审核，最后生成思维导图。.",
+        "source_chunk_ids": [
+          "chunk:1"
+        ],
+        "confidence": 0.55
+      }
+    },
+    {
+      "source": "default:entity:llm",
+      "target": "default:entity:should",
+      "kind": "related_to",
+      "attrs": {
+        "knowledge_base_id": "default",
+        "source_record_id": "manual:graph-policy",
+        "evidence": "LLM should review extracted items before they become graph nodes.",
+        "source_chunk_ids": [
+          "chunk:1"
+        ],
+        "confidence": 0.55
+      }
+    }
+  ]
+}
