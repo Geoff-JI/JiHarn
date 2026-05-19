@@ -6,7 +6,11 @@ __pycache__/
 venv/
 .env
 
-# Editors / OS
+# Local environment config (do not commit secrets)
+.env
+.env.*
+# local workspace and package caches
+/.packages/
 .idea/
 .vscode/
 .DS_Store
