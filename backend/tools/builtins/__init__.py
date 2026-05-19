@@ -20,6 +20,7 @@ from .skill_manage import SkillManageTool
 from .tool_search import ToolSearchTool
 from .web_search import WebSearchTool
 from .write_file import WriteFileTool
+from .hotel_search import HotelSearchTool
 
 __all__ = [
     "CodeExecutionTool",
@@ -36,5 +37,6 @@ __all__ = [
     "SkillManageTool",
     "ToolSearchTool",
     "WebSearchTool",
+    "HotelSearchTool",
     "WriteFileTool",
 ]

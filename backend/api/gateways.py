@@ -39,6 +39,18 @@ class GatewayTestPayload(BaseModel):
     text: str = Field(default="", description="Message text the synthetic event carries.")
     user_id: str = Field(default="jiharn-test", description="User id stamped on the event.")
     channel_id: str = Field(default="jiharn-test", description="Channel id stamped on the event.")
+    reply_target_id: Optional[str] = Field(
+        default=None,
+        description="Optional outbound target id to use for reply testing.",
+    )
+    reply_target_type: str = Field(
+        default="channel",
+        description="Outbound target type for reply testing.",
+    )
+    reply_target_display_name: str = Field(
+        default="",
+        description="Human-readable label for the synthetic reply target.",
+    )
 
 
 def build_router() -> APIRouter:
@@ -76,6 +88,7 @@ def build_router() -> APIRouter:
         text = (body.text or "").strip() or "[JiHarn gateway test ping]"
         ts = datetime.now(timezone.utc)
         message_id = f"test-{int(ts.timestamp())}"
+        reply_target_id = (body.reply_target_id or body.channel_id or "").strip()
         message = IncomingMessage(
             platform=name,
             channel_id=body.channel_id,
@@ -85,8 +98,9 @@ def build_router() -> APIRouter:
             timestamp=ts,
             reply_target=DeliveryTarget(
                 platform=name,
-                target_type="channel",
-                target_id=body.channel_id,
+                target_type=(body.reply_target_type or "channel").strip() or "channel",
+                target_id=reply_target_id,
+                display_name=(body.reply_target_display_name or body.channel_id).strip(),
             ),
             raw={"source": "/api/gateways/{name}/test"},
         )

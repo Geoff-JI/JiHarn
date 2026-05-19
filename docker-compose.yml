@@ -6,8 +6,10 @@ services:
       context: .
       dockerfile: Dockerfile
       args:
+        BASE_IMAGE: ${JIHARN_BASE_IMAGE:-docker.m.daocloud.io/library/python:3.11-slim-bookworm}
         PIP_INDEX_URL: ${PIP_INDEX_URL:-}
-        APT_MIRROR_URL: ${APT_MIRROR_URL:-}
+        APT_MIRROR_URL: ${JIHARN_APT_MIRROR_URL:-https://mirrors.ustc.edu.cn}
+        APT_SECURITY_MIRROR_URL: ${JIHARN_APT_SECURITY_MIRROR_URL:-https://mirrors.ustc.edu.cn}
     image: jiharn:local
     container_name: jiharn
     restart: unless-stopped

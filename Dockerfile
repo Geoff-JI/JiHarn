@@ -1,7 +1,9 @@
-FROM python:3.11-slim-bookworm AS runtime
+ARG BASE_IMAGE=docker.m.daocloud.io/library/python:3.11-slim-bookworm
+FROM ${BASE_IMAGE} AS runtime
 
 ARG PIP_INDEX_URL
 ARG APT_MIRROR_URL
+ARG APT_SECURITY_MIRROR_URL
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
@@ -52,11 +54,13 @@ WORKDIR /app
 RUN set -eux; \
     if [ -n "${APT_MIRROR_URL:-}" ]; then \
         MIRROR="${APT_MIRROR_URL%/}"; \
+        SECURITY_MIRROR="${APT_SECURITY_MIRROR_URL:-$MIRROR}"; \
+        SECURITY_MIRROR="${SECURITY_MIRROR%/}"; \
         for f in /etc/apt/sources.list /etc/apt/sources.list.d/debian.sources; do \
             if [ -f "$f" ]; then \
                 sed -i \
                     -e "s|https\\?://deb.debian.org|$MIRROR|g" \
-                    -e "s|https\\?://security.debian.org|$MIRROR|g" \
+                    -e "s|https\?://security.debian.org|$SECURITY_MIRROR|g" \
                     "$f"; \
             fi; \
         done; \

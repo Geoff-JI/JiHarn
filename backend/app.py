@@ -50,6 +50,7 @@ from .gateways.manager import GatewayManager
 from .gateways.webhook import WebhookGateway, build_router as build_webhook_router
 from .gateways.wecom_bot import WeComBotGateway
 from .gateways.weixin import WeixinGateway
+from .gateways.feishu import FeishuGateway, build_router as build_feishu_router
 from .graph.nightly import NightlyGraphPipeline
 from .graph.scheduler import KnowledgeGraphScheduler
 from .graph.source import collect_graph_records
@@ -86,6 +87,7 @@ from .tools.builtins import (
     ReadFileTool,
     SendMessageTool,
     SkillManageTool,
+        HotelSearchTool,
     ToolSearchTool,
     WriteFileTool,
 )
@@ -159,6 +161,8 @@ async def lifespan(app: FastAPI) -> AsyncIterator[None]:
 
     tool_registry = ToolRegistry()
     tool_registry.register(ToolSearchTool(tool_registry))
+    # Register hotel search built-in (fallback + RollingGo HTTP)
+    tool_registry.register(HotelSearchTool(tool_registry))
     register_core_web_query_tools(tool_registry)
     tool_registry.register_many(
         [
@@ -405,6 +409,10 @@ async def lifespan(app: FastAPI) -> AsyncIterator[None]:
 
     weixin_gateway = WeixinGateway(handler=manager.handle_incoming)
     manager.register(weixin_gateway)
+    # Feishu gateway (minimal webhook + router)
+    feishu_gateway = FeishuGateway(handler=manager.handle_incoming)
+    manager.register(feishu_gateway)
+    app.include_router(build_feishu_router(feishu_gateway))
 
     # send_message_tool needs the gateway manager to dispatch
     # outbound. Register it after the manager is fully wired up so the

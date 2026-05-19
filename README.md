@@ -1,5 +1,450 @@
 # JiHarn
 
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3.11%2B-blue)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.115%2B-green)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-pgvector-336791)
+![Neo4j](https://img.shields.io/badge/Neo4j-5.x-008CC1)
+![Redis](https://img.shields.io/badge/Redis-7.x-DC382D)
+![Docker](https://img.shields.io/badge/Docker-Ready-2496ED)
+![License](https://img.shields.io/badge/License-MIT-informational)
+
+**让知识有脉络，让助理会成长**
+
+一个面向个人日常使用的 **IM 优先**、**持续学习**的 AI 助理平台。
+
+[快速开始](#-快速开始) • [特性](#-核心特性) • [与竞品对比](#-与-hermes--opencraw-对比) • [架构](#-架构设计) • [文档](#-深入了解) • [贡献](#-贡献)
+
+</div>
+
+---
+
+## 📖 简介
+
+JiHarn 是一个以微信、飞书等 **IM 为一等公民**的个人 AI 助理平台。它把意图识别、记忆注入、技能调用、工具执行和知识沉淀串成一条连续流程，让助理不仅能回答问题，还能持续积累：
+
+- 📝 **长期记忆**（用户偏好、固定习惯、可复用事实）
+- 🎯 **可复用技能**（SKILL.md 格式，热加载）
+- 🌐 **知识图谱**（Neo4j 异步抽取结构化关系）
+- 🔧 **MCP 工具生态**（npm / pip / git 包，运行时安装）
+
+**品牌定位**：一个会记住你、会调用工具、会沉淀经验的 IM 原生 AI 助理。
+
+---
+
+## ✨ 核心特性
+
+| 特性 | 说明 |
+|------|------|
+| **IM 原生多渠道** | 微信 / 飞书 / 企业微信 / Webhook，统一网关接口 |
+| **长期记忆注入** | 每次对话自动召回个人偏好和历史上下文，学习你的习惯 |
+| **技能热加载** | 磁盘上写 `SKILL.md`，下一秒生效；no restart needed |
+| **MCP 工具扩展** | 运行时安装 npm / pip 包；三级权限（safe / confirm / deny）；失败学习 |
+| **知识沉淀三层** | 答案缓存 → 文档 wiki → Neo4j 知识图谱 |
+| **GraphRAG 可视化** | LLM 自动从记忆 / wiki 抽取结构化知识，前端实时渲染 |
+| **一键 Docker 部署** | PostgreSQL + pgvector + Neo4j + Redis 一起拉起 |
+| **对话定时任务** | 支持 Cron 触发技能，按时推送到 IM |
+| **背景审查 Fork** | Turn 结束后异步沉淀技能、更新记忆、抽取图谱 |
+| **上下文智能压缩** | 长对话自动摘要，保护 token 预算 |
+
+---
+
+## 🚀 快速开始
+
+### 前置条件
+
+- Docker & Docker Compose（或 Python 3.11+）
+- OpenAI 兼容 API（如 DeepSeek / Qwen / Claude API）
+- 微信 / 飞书 账号（可选，Webhook 测试不需要）
+
+### 本地部署（120 秒）
+
+```bash
+# Clone 仓库
+git clone https://github.com/Geoff-JI/JiHarn.git
+cd JiHarn
+
+# 配置环境变量（复制模板并填入你的 API key）
+cp .env.example .env
+# 编辑 .env，填入 OPENAI_API_KEY / OPENAI_MODEL 等
+
+# 启动所有服务（PostgreSQL + Neo4j + Redis + JiHarn）
+docker compose up -d
+
+# 等待服务健康（~30s）
+sleep 30 && curl http://localhost:8020/api/health
+```
+
+### 测试对话（Webhook）
+
+```bash
+# 发送合成消息，测试入站流程
+curl -X POST http://localhost:8020/api/gateways/webhook \
+  -H "Content-Type: application/json" \
+  -d '{
+    "platform":"webhook",
+    "channel_id":"test",
+    "user_id":"user1",
+    "text":"帮我查一下今天的天气"
+  }'
+
+# 检查健康状态与已加载的技能
+curl http://localhost:8020/api/health
+curl http://localhost:8020/api/skills
+```
+
+### 接入微信（可选）
+
+```bash
+# 启动微信扫码登录 CLI（需要个人微信账号）
+docker compose run --rm weixin-login
+
+# 按提示扫码，自动创建 DeliveryTarget
+```
+
+### 接入飞书（可选）
+
+```bash
+# 创建飞书机器人 Webhook 目标，用于出站发送
+curl -X POST http://localhost:8020/api/delivery-targets \
+  -H "Content-Type: application/json" \
+  -d '{
+    "platform":"feishu",
+    "target_type":"channel",
+    "target_id":"https://open.feishu.cn/open-apis/bot/v2/hook/YOUR_WEBHOOK_KEY",
+    "display_name":"我的飞书群",
+    "enabled":true
+  }'
+```
+
+---
+
+## 📊 与 Hermes / OpenCraw 对比
+
+| 维度 | **JiHarn** | **Hermes** | **OpenCraw** |
+|-----|----------|----------|------------|
+| **IM 优先设计** | ✅ 一等公民（微信/飞书/WebHook） | ⚠️ 支持但后来才加 | ❌ 主要是网页 API |
+| **长期记忆系统** | ✅ PostgreSQL + 召回+防污染 | ✅ 类似实现 | ❌ 无持久化学习 |
+| **技能管理** | ✅ SKILL.md 热加载，磁盘优先 | ✅ 技能库，需重启 | ❌ 无技能概念 |
+| **MCP 支持** | ✅ stdio + HTTP，运时安装npm/pip | ⚠️ 部分 MCP | ❌ 主要是 web API |
+| **知识图谱** | ✅ Neo4j + LLM 异步抽取 | ✅ 有但受限 | ⚠️ 基于爬虫解析 |
+| **定时任务推送** | ✅ Cron 驱动技能，推到 IM | ✅ 支持 | ❌ Pull 模式 |
+| **单机部署** | ✅ Docker 一键 + 轻量级 | ⚠️ 多服务复杂 | ❌ 需爬虫基础设施 |
+| **失败学习模式** | ✅ 自动记录失败+启发式避坑 | ⚠️ 基础实现 | ❌ 无学习 |
+| **上下文管理** | ✅ TurboRAG 自动摘要 | ✅ 类似 | ⚠️ 基础裁剪 |
+| **权限控制** | ✅ 三级（safe / confirm / deny） | ✅ 类似 | ❌ 无细粒度 |
+| **开源协议** | ✅ MIT（生产友好） | ✅ 开源 | ⚠️ 部分闭源 |
+| **代码复杂度** | ✅ 单 Python 进程 | ⚠️ 微服务架构 | ❌ 爬虫依赖重 |
+
+**核心差异**：
+
+- **JiHarn** 把 **IM 当一等公民**（不是后来才想起来），记忆、技能、图谱全在一个 Python 进程里，单机足够，Docker 一键启动。
+- **Hermes**（闭源）是商用助理产品，功能完整但部署复杂，定位是 SaaS。
+- **OpenCraw** 主要是网页爬虫 + 大模型聚合，重点不在 IM 和长期学习，更多是信息抓取。
+
+---
+
+## 🏗️ 架构设计
+
+### 分层抽象（参考 OSI 模型）
+
+```
+        ┌──────────────────────────────────────────┐
+        │   IM 层（对话 / Docker 部署）             │  ← 用户交互
+        │  ┌────────────────────────────────────┐  │
+        │  │   工具层（Tools / MCP，可插拔）      │  │  ← 用户装卸
+        │  │  ┌──────────────────────────────┐  │  │
+        │  │  │   核心层（Agent / Memory /     │  │  │  ← 完全透明
+        │  │  │   Skills / GraphRAG /         │  │  │
+        │  │  │   Wiki / ContextEngine）       │  │  │
+        │  │  └──────────────────────────────┘  │  │
+        │  └────────────────────────────────────┘  │
+        └──────────────────────────────────────────┘
+```
+
+### 数据流
+
+```
+用户消息（微信/飞书）
+    ↓
+意图识别 + 技能路由
+    ↓
+记忆注入（召回偏好/习惯）
+    ↓
+技能加载器（磁盘 SKILL.md）
+    ↓
+Agent Loop（LLM + 工具）
+    ↓  ↓  ↓
+安全权限检查 → 工具执行 → 结果反馈
+    ↓
+回复 IM
+    ↓
+【异步后台】
+沉淀技能 → 更新记忆 → 抽取图谱 → Neo4j 可视化
+```
+
+### 核心模块
+
+| 模块 | 职责 |
+|------|------|
+| `backend/agent/` | Agent Loop + 意图路由 + 上下文压缩 + 失败学习 |
+| `backend/memory/` | 长期记忆注入、召回、防污染扫描 |
+| `backend/skills/` | 技能加载器、curation、沉淀管理 |
+| `backend/graph/` | LLM 知识图谱抽取 + Neo4j 持久化 + 前端可视化 |
+| `backend/gateways/` | IM 多渠道适配（微信/飞书/WebHook） |
+| `backend/tools/` | 工具注册表、权限管理、MCP 子系统 |
+| `backend/wiki/` | 答案缓存 + 文档 wiki 输出 |
+| `backend/cron/` | 定时任务调度与推送 |
+| `backend/harness/` | 观测、进度、控制面 |
+
+---
+
+## 📚 深入了解
+
+### 核心概念
+
+1. **长期记忆系统**（[详见 memory/](backend/memory/)）
+   - 用户偏好、固定习惯、可复用事实
+   - PostgreSQL 存储，每次对话自动召回
+   - 防污染扫描（12 条威胁正则 + 不可见 Unicode 拒绝）
+   - 意图检测（「以后」「记住」「默认」等触发词）
+
+2. **技能管理**（[详见 skills/](backend/skills/)）
+   - SKILL.md 格式，磁盘优先，热加载
+   - Skill Loader 按需加载，避免 token 爆炸
+   - 沉淀机制：背景 review fork 自动生成新技能
+
+3. **工具与 MCP**（[详见 tools/](backend/tools/) + [mcp/](backend/mcp/)）
+   - 15 个内置工具（搜索、文件读写、代码执行等）
+   - MCP 子系统：stdio + HTTP 双 transport
+   - 运行时安装：npm / pip / uvx / git_npm / git_pip
+   - 三级权限：safe（直跑）/ confirm（等 IM yes）/ deny（禁止）
+
+4. **知识沉淀三层**（[详见 graph/ 与 wiki/](backend/graph/)）
+   - 答案缓存（毫秒级 hit）
+   - 文档 wiki（文件读）
+   - 知识图谱（Neo4j 异步抽取）
+
+5. **对话定时任务**（[详见 cron/](backend/cron/)）
+   - Cron 表达式驱动
+   - 按时推送到 IM
+
+### 关键特性
+
+- **防污染设计**：区分"确认词"（如 `可以`）与"补槽词"（如 `三天`），避免误写 wiki
+- **失败学习**：自动记录失败模式，防止重复踩坑
+- **上下文压缩**：长对话自动摘要，保护 token 预算
+- **后台沉淀**：Turn 结束后异步更新记忆、生成技能、抽取图谱
+
+### 文件结构
+
+```
+JiHarn/
+├── backend/              # 核心应用
+│   ├── agent/            # Agent Loop + 路由 + 压缩
+│   ├── memory/           # 长期记忆系统
+│   ├── skills/           # 技能加载与沉淀
+│   ├── graph/            # 知识图谱 + Neo4j
+│   ├── gateways/         # IM 多渠道适配
+│   ├── tools/            # 工具系统 + MCP
+│   ├── wiki/             # 答案缓存 + wiki 输出
+│   ├── cron/             # 定时任务
+│   ├── api/              # FastAPI 路由
+│   └── ...
+├── workspace/            # 用户数据
+│   ├── skills/           # SKILL.md 文件库
+│   ├── knowledge_modes/  # 知识模式定义
+│   ├── memory/           # 持久化记忆 + 日志
+│   └── graph/            # 图谱缓存
+├── config/               # 配置文件
+├── docker-compose.yml    # 一键部署（4 服务）
+├── Dockerfile            # 应用镜像
+└── requirements.txt      # Python 依赖
+```
+
+---
+
+## 💻 使用指南
+
+### 在 IM 里做技能管理
+
+在微信/飞书里直接输入命令：
+
+```
+装一个查天气的工具
+→ agent 搜 MCP registry → yes/no → 装好 → 记住
+
+我要经常查体重
+→ agent 沉淀一个"每周一查体重"的技能
+
+list 已装工具
+→ 打印当前工具列表
+
+我今天的日报内容是 xxx，帮我保存
+→ 写入知识库 + wiki 页 + 异步抽取图谱
+```
+
+### REST API 快速查看
+
+```bash
+# 健康检查 + 已加载技能
+curl http://localhost:8020/api/health
+curl http://localhost:8020/api/skills
+
+# 查看已装工具
+curl http://localhost:8020/api/tools
+
+# 查看长期记忆
+curl http://localhost:8020/api/memory
+
+# 查看知识图谱预览
+curl http://localhost:8020/api/graph-rag
+
+# 查看定时任务
+curl http://localhost:8020/api/cron/jobs
+
+# 发送 Webhook 测试消息
+curl -X POST http://localhost:8020/api/gateways/webhook \
+  -H "Content-Type: application/json" \
+  -d '{"platform":"webhook","channel_id":"c1","user_id":"u1","text":"你好"}'
+```
+
+### 自写技能
+
+在 `workspace/skills/<name>/SKILL.md` 里写一个 Markdown：
+
+```markdown
+# 我的天气查询技能
+
+## metadata.jiharn
+triggers:
+  - 天气
+  - 今天怎么样
+
+## 主体
+
+你是一个天气专家，帮用户查询实时天气。
+优先调用 `web_search` 工具搜索 URL，再整理回复。
+
+当用户问起天气、温度、雨天、防晒时，启动此技能。
+```
+
+保存后自动热加载，下次对话立即生效，无需重启。
+
+### 自定义知识模式
+
+创建 `workspace/knowledge_modes/<your-mode>/` 目录：
+
+```
+knowledge_modes/
+└── research-papers/
+    ├── MODE.md              # 知识模式定义
+    ├── schema.md            # 项目脚手架
+    ├── wiki/                # wiki 输出（自动生成）
+    │   ├── index.md
+    │   ├── paper-1.md
+    │   └── ...
+    └── raw/                 # 原始素材（可选）
+```
+
+在 IM 里输入 `知识摄入` 工具，选择模式，JiHarn 会自动：
+1. 解析内容 → wiki 页
+2. 后台异步抽取 → Neo4j 知识图谱
+
+---
+
+## 🛠️ 开发与贡献
+
+### 本地开发（不用 Docker）
+
+```bash
+# 1. 创建虚拟环境
+python -m venv .venv
+source .venv/bin/activate  # macOS/Linux
+# 或 .venv\Scripts\activate  # Windows
+
+# 2. 安装依赖
+pip install -r requirements.txt
+
+# 3. 启动数据库（可用 Docker）
+docker compose up -d postgres redis neo4j
+# 或 Docker Desktop 手动启动
+
+# 4. 配置 .env（复制 .env.example 并填入 API key）
+cp .env.example .env
+
+# 5. 启动应用
+python -m uvicorn backend.app:app --reload --host 0.0.0.0 --port 8020
+```
+
+### 提交贡献
+
+1. Fork 仓库
+2. 创建特性分支：`git checkout -b feature/xyz`
+3. 提交改动：`git commit -m "feat: xxx"`
+4. 推送分支：`git push origin feature/xyz`
+5. 开启 Pull Request
+
+**代码风格**：
+- Python 3.11+，遵循 PEP 8
+- 使用 type hints
+- 文档字符串采用 Google 风格
+
+---
+
+## 📋 常见问题
+
+### Q: 没有 OpenAI 账号能用吗？
+**A**：可以。Webhook gateway 测试不需要 LLM。或使用国内兼容 API（如 DeepSeek / Qwen）。
+
+### Q: 支持多用户吗？
+**A**：目前是单人助理设计。多用户场景需自行改造记忆库加 user_id 分片。
+
+### Q: 能离线运行吗？
+**A**：LLM 需要网络。本地工具（搜索、文件读写）支持离线；web_search 可选。
+
+### Q: 数据会泄露吗？
+**A**：所有数据本地存储（PostgreSQL + Neo4j），不上传任何第三方平台（除了 LLM API 调用）。
+
+### Q: 如何迁移到生产环境？
+**A**：替换 `.env` 中的数据库 URL（指向生产 PostgreSQL + Neo4j）；建议加反向代理（nginx）和 TLS；持久化卷映射到高可用存储。
+
+---
+
+## 🙏 致谢
+
+JiHarn 参考了：
+
+- **Hermes Agent**：记忆系统设计灵感
+- **OpenClaw**：工具生命周期与 MCP 安全管线
+- **FastAPI** / **SQLAlchemy** / **pgvector**：核心技术栈
+- **Neo4j** / **Redis**：数据持久化
+
+---
+
+## 📄 许可证
+
+MIT License. 完整授权声明（含每个上游 MIT 全文）见 [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md)。
+
+---
+
+## 📞 联系与反馈
+
+- 🐛 问题报告：[GitHub Issues](https://github.com/Geoff-JI/JiHarn/issues)
+- 💡 功能建议：[GitHub Discussions](https://github.com/Geoff-JI/JiHarn/discussions)
+
+---
+
+<div align="center">
+
+**让知识有脉络，让助理会成长。** 🚀
+
+如果觉得有帮助，请给个 ⭐️ 呀！
+
+</div>
+# JiHarn
+
 面向个人日常使用的 IM 优先成长型 AI 助理平台。
 
 > 中文名：JiHarn
@@ -12,7 +457,6 @@ JiHarn 是一个以微信、飞书等 IM 场景为入口的个人 AI 助理平�
 
 ![JiHarn preview](photo.png)
 
-📺 **项目演示视频**：[bilibili.com/video/BV1bc5S6dEq6](https://www.bilibili.com/video/BV1bc5S6dEq6/)
 
 项目基于 `FastAPI`、`PostgreSQL + pgvector`、`Neo4j`、`Redis`、`MCP` 和 OpenAI 兼容大模型构建。系统采用 **先识别意图与技能，再注入记忆与知识，再调用工具执行，最后沉淀技能、偏好与知识图谱** 的流程，可在微信 / 飞书等 IM 场景下完成论文查询、旅游规划、日报订阅、定时任务、知识沉淀、图谱抽取等日常任务。
 
@@ -877,6 +1321,12 @@ JIHARN_SEARXNG_URL=
 ---
 
 ## License
+
+## 原始项目 / Upstream
+
+- **[ZLAgent](https://github.com/Kkkirito-123/ZLAgent)**：本项目的原始仓库与代码基础，JiHarn 的品牌、命名与对外文案调整均基于该版本演进。
+
+## 致谢 / Third-Party References
 
 本项目代码以 **MIT License** 发布。
 
